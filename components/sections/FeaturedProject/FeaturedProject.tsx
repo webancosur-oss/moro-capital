@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { getImageProps } from "next/image";
 import { ArrowUpRight, MapPin } from "lucide-react";
 
 import Container from "@/components/layout/Container/Container";
@@ -25,6 +25,31 @@ const facts = [
     label: "Locales comerciales",
   },
 ];
+
+/* Art direction: panorámica en desktop, torre vertical en móvil */
+const imageAlt = "Moro 416 - proyecto inmobiliario en Huancayo";
+
+const {
+  props: { srcSet: desktopSrcSet },
+} = getImageProps({
+  alt: imageAlt,
+  src: "/images/projects/moro416.webp",
+  width: 1500,
+  height: 587,
+  quality: 80,
+  sizes: "(max-width: 1440px) 100vw, 1400px",
+});
+
+const {
+  props: { srcSet: mobileSrcSet, ...mobileImgProps },
+} = getImageProps({
+  alt: imageAlt,
+  src: "/images/about/moro416.webp",
+  width: 1122,
+  height: 1402,
+  quality: 80,
+  sizes: "100vw",
+});
 
 export default function FeaturedProject() {
   return (
@@ -90,14 +115,23 @@ export default function FeaturedProject() {
         <Reveal>
           <div className={styles.visual}>
 
-            <Image
-              src="/images/projects/moro416-hero.webp"
-              alt="Moro 416 - proyecto inmobiliario en Huancayo"
-              fill
-              sizes="(max-width: 850px) 100vw, 90vw"
-              className={styles.image}
-              priority
-            />
+            <picture>
+              <source
+                media="(min-width: 700px)"
+                srcSet={desktopSrcSet}
+                sizes="(max-width: 1440px) 100vw, 1400px"
+              />
+              <source
+                media="(max-width: 699px)"
+                srcSet={mobileSrcSet}
+                sizes="100vw"
+              />
+              {/* eslint-disable-next-line jsx-a11y/alt-text */}
+              <img
+                {...mobileImgProps}
+                className={styles.image}
+              />
+            </picture>
 
             <div className={styles.overlay} />
 

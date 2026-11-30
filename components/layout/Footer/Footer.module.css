@@ -1,8 +1,8 @@
 .footer {
-  --dark: #092328;
-  --dark-soft: #12544f;
-  --green: #2a835f;
-  --light-green: #8bbb92;
+  --dark: #0a0a0a;
+  --dark-soft: #1c1c1c;
+  --green: #00a74f;
+  --light-green: #3dbb74;
 
   --white: #ffffff;
   --white-soft: rgba(255, 255, 255, 0.72);
@@ -29,9 +29,9 @@
   background:
     linear-gradient(
       125deg,
-      #12544f 0%,
-      #2a835f 52%,
-      #12544f 100%
+      #1c1c1c 0%,
+      #2e2e2e 52%,
+      #1c1c1c 100%
     );
 
   padding: 92px 0 88px;
@@ -48,7 +48,7 @@
 
   border-radius: 50%;
 
-  background: rgba(139, 187, 146, 0.12);
+  background: rgba(181, 181, 181, 0.12);
 
   pointer-events: none;
 }
@@ -118,7 +118,7 @@ font-size: clamp(38px, 3.4vw, 58px);
 
   line-height: 1.03;
 
-  letter-spacing: -0.04em;
+  letter-spacing: -0.025em;
 
   color: var(--white);
 }
@@ -162,7 +162,7 @@ font-size: clamp(38px, 3.4vw, 58px);
 
   justify-content: space-between;
 
-  background: rgba(9, 35, 40, 0.14);
+  background: rgba(10, 10, 10, 0.14);
 
   color: var(--white);
 
@@ -178,7 +178,7 @@ font-size: clamp(38px, 3.4vw, 58px);
 }
 
 .contactLink:hover {
-  background: rgba(9, 35, 40, 0.29);
+  background: rgba(10, 10, 10, 0.29);
 }
 
 .contactLink:hover .cardArrow {

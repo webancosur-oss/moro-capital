@@ -141,10 +141,10 @@ font-size: 13px;
 
   border-radius: 50%;
 
-  background: #8bbb92;
+  background: #00a74f;
 
   box-shadow:
-    0 0 0 3px rgba(139, 187, 146, 0.08);
+    0 0 0 3px rgba(0, 167, 79, 0.18);
 }
 
 
@@ -188,14 +188,14 @@ font-size: 13px;
   background: rgba(255, 255, 255, 0.06);
 
   border-color:
-    rgba(139, 187, 146, 0.35);
+    rgba(181, 181, 181, 0.35);
 }
 
 .menuButtonOpen {
   background: rgba(255, 255, 255, 0.06);
 
   border-color:
-    rgba(139, 187, 146, 0.35);
+    rgba(181, 181, 181, 0.35);
 }
 
 
@@ -323,7 +323,7 @@ font-size: 13px;
     38px
     35px;
 
-  background: #092328;
+  background: #0a0a0a;
 
   box-shadow:
     -15px 0 50px rgba(0, 0, 0, 0.2);
@@ -422,7 +422,7 @@ font-size: 19px;
 }
 
 .mobileNavLinkActive > span:first-child {
-  color: #8bbb92;
+  color: #b5b5b5;
 }
 
 
@@ -440,11 +440,11 @@ font-size: 19px;
   height: 33px;
 
   border: 1px solid
-    rgba(139, 187, 146, 0.2);
+    rgba(181, 181, 181, 0.2);
 
   border-radius: 50%;
 
-  color: #8bbb92;
+  color: #b5b5b5;
 
   transition:
     background 0.25s ease,
@@ -453,7 +453,7 @@ font-size: 19px;
 }
 
 .mobileNavLink:hover .mobileNavArrow {
-  background: #2a835f;
+  background: #2e2e2e;
 
   color: #ffffff;
 
@@ -504,7 +504,7 @@ font-size: 15px;
 
   border-radius: 999px;
 
-  background: #2a835f;
+  background: #2e2e2e;
 
   color: #ffffff;
 
@@ -520,7 +520,7 @@ font-size: 11px;
 }
 
 .mobileCta:hover {
-  background: #347e62;
+  background: #00a74f;
 
   transform: translateY(-2px);
 }

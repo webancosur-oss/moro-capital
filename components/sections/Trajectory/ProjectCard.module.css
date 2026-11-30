@@ -3,7 +3,7 @@
 
   overflow: hidden;
 
-  color: #092328;
+  color: #0a0a0a;
 }
 
 .imageWrap {
@@ -13,7 +13,7 @@
 
   overflow: hidden;
 
-  background: #cbd2ce;
+  background: #cecece;
 }
 
 .image {
@@ -34,8 +34,8 @@
   background:
     linear-gradient(
       180deg,
-      rgba(9, 35, 40, 0.02) 25%,
-      rgba(9, 35, 40, 0.78) 100%
+      rgba(10, 10, 10, 0.02) 25%,
+      rgba(10, 10, 10, 0.78) 100%
     );
 }
 
@@ -50,7 +50,7 @@
   border: 1px solid rgba(255, 255, 255, 0.3);
   border-radius: 999px;
 
-  background: rgba(9, 35, 40, 0.65);
+  background: rgba(10, 10, 10, 0.65);
 
   backdrop-filter: blur(10px);
 
@@ -108,9 +108,9 @@ font-size: 11px;
 }
 
 .card:hover .icon {
-  background: #2a835f;
+  background: #2e2e2e;
 
-  border-color: #2a835f;
+  border-color: #2e2e2e;
 
   transform: rotate(4deg);
 }
@@ -120,13 +120,13 @@ font-size: 11px;
 
   background: transparent;
 
-  color: #092328;
+  color: #0a0a0a;
 }
 
 .content h3 {
   margin: 0;
 
-  color: #092328;
+  color: #0a0a0a;
 
 font-size: 20px;
   font-weight: 700;
@@ -139,7 +139,7 @@ font-size: 20px;
 
   margin-top: 7px;
 
-  color: #536562;
+  color: #5c5c5c;
 
 font-size: 11px;
   font-weight: 500;
@@ -150,7 +150,7 @@ font-size: 11px;
 
   margin: 17px 0 0;
 
-  color: #52615e;
+  color: #5a5a5a;
 
 font-size: 13px;
   line-height: 1.7;
@@ -170,7 +170,7 @@ font-size: 13px;
   }
 
   .content span {
-    color: #52615e;
+    color: #5a5a5a;
   }
 
   .content p {

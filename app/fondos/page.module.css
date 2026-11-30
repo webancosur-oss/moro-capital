@@ -1,12 +1,12 @@
 .page {
-  --dark: #092328;
-  --dark-soft: #12544f;
-  --green: #2a835f;
-  --light-green: #8bbb92;
+  --dark: #0a0a0a;
+  --dark-soft: #1c1c1c;
+  --green: #00a74f;
+  --light-green: #3dbb74;
 
   --cream: #f2f0eb;
   --white: #ffffff;
-  --text: #092328;
+  --text: #0a0a0a;
   --muted: #66716f;
 
   width: 100%;
@@ -21,7 +21,7 @@
 .marketSection {
   position: relative;
   width: 100%;
-  padding: 145px 0 120px;
+  padding: max(145px, var(--header-offset)) 0 120px;
   background: var(--cream);
   color: var(--text);
 }
@@ -70,8 +70,8 @@ font-size: 12px;
 font-size: clamp(3.4rem, 5.2vw, 5.8rem);
   font-weight: 400;
 
-  line-height: 0.92;
-  letter-spacing: -0.065em;
+  line-height: 1;
+  letter-spacing: -0.035em;
 }
 
 .marketText {
@@ -81,7 +81,7 @@ font-size: clamp(3.4rem, 5.2vw, 5.8rem);
 .marketText p {
   margin: 0 0 20px;
 
-  color: #596563;
+  color: #5f5f5f;
 
 font-size: 15px;
   line-height: 1.75;
@@ -116,7 +116,7 @@ font-size: 15px;
 
   padding: 42px;
 
-  border: 1px solid rgba(9, 35, 40, 0.13);
+  border: 1px solid rgba(10, 10, 10, 0.13);
 
   background: rgba(255, 255, 255, 0.18);
 }
@@ -128,13 +128,13 @@ font-size: 15px;
 }
 
 .mainData strong {
-  color: #20a05a;
+  color: #0a0a0a;
 
 font-size: clamp(4.2rem, 6vw, 6.5rem);
   font-weight: 400;
 
-  line-height: 0.9;
-  letter-spacing: -0.065em;
+  line-height: 1;
+  letter-spacing: -0.035em;
 }
 
 .mainData span {
@@ -152,7 +152,7 @@ font-size: 12px;
 
   margin: 28px 0 20px;
 
-  background: rgba(9, 35, 40, 0.12);
+  background: rgba(10, 10, 10, 0.12);
 }
 
 
@@ -198,7 +198,7 @@ font-size: 11px;
   display: block;
   height: 100%;
 
-  background: #5c6864;
+  background: #626262;
 }
 
 .dataBarLarge {
@@ -235,7 +235,7 @@ font-size: 11px;
   margin-top: 30px;
   padding-top: 18px;
 
-  border-top: 1px solid rgba(9, 35, 40, 0.1);
+  border-top: 1px solid rgba(10, 10, 10, 0.1);
 }
 
 .dataFooter span {
@@ -264,7 +264,7 @@ font-size: 9px;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
 
-  border-top: 1px solid rgba(9, 35, 40, 0.14);
+  border-top: 1px solid rgba(10, 10, 10, 0.14);
 }
 
 .insight {
@@ -272,7 +272,7 @@ font-size: 9px;
 
   padding: 28px 35px;
 
-  border-right: 1px solid rgba(9, 35, 40, 0.14);
+  border-right: 1px solid rgba(10, 10, 10, 0.14);
 }
 
 .insight:first-child {
@@ -315,7 +315,7 @@ font-size: 11px;
 @media (max-width: 1100px) {
 
   .marketSection {
-    padding: 120px 0 100px;
+    padding: max(120px, var(--header-offset)) 0 100px;
   }
 
   .marketContainer {
@@ -350,7 +350,7 @@ font-size: 11px;
 @media (max-width: 850px) {
 
   .marketSection {
-    padding: 100px 0 85px;
+    padding: max(100px, var(--header-offset)) 0 85px;
   }
 
   .marketContainer {
@@ -398,7 +398,7 @@ font-size: 11px;
 @media (max-width: 600px) {
 
   .marketSection {
-    padding: 80px 0 70px;
+    padding: max(80px, var(--header-offset)) 0 70px;
   }
 
   .marketContainer {
@@ -420,7 +420,7 @@ font-size: 11px;
   .marketTitle h1 {
     font-size: clamp(2.9rem, 13vw, 4rem);
 
-    line-height: 0.94;
+    line-height: 1.04;
   }
 
   .marketText p {
@@ -493,7 +493,7 @@ font-size: 11px;
     padding: 22px 0;
 
     border-right: 0;
-    border-bottom: 1px solid rgba(9, 35, 40, 0.14);
+    border-bottom: 1px solid rgba(10, 10, 10, 0.14);
   }
 
   .insight:last-child {
@@ -522,7 +522,7 @@ font-size: 11px;
   }
 
   .marketSection {
-    padding-top: 70px;
+    padding-top: max(70px, var(--header-offset));
   }
 
   .marketTitle h1 {

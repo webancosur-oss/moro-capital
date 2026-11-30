@@ -3,7 +3,7 @@ import type {
   Viewport,
 } from "next";
 
-import { Caveat } from "next/font/google";
+import { Caveat, Manrope } from "next/font/google";
 
 import Header from "@/components/layout/Header/Header";
 import Footer from "@/components/layout/Footer/Footer";
@@ -26,6 +26,18 @@ const script = Caveat({
     "600",
     "700",
   ],
+});
+
+
+/* =========================================================
+   TIPOGRAFÍA SANS-SERIF (TODO EL SITIO)
+   ========================================================= */
+
+const sans = Manrope({
+  variable: "--font-sans",
+  subsets: ["latin"],
+  display: "swap",
+  weight: ["300", "400", "500", "600", "700", "800"],
 });
 
 
@@ -93,8 +105,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es">
-      <body className={script.variable}>
+    <html lang="es" className={`${sans.variable} ${script.variable}`}>
+      <body>
         <Header />
 
         {children}

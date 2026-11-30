@@ -5,7 +5,7 @@
   align-items: flex-end;
   overflow: hidden;
 
-  background: #092328;
+  background: #0a0a0a;
   color: #ffffff;
 }
 
@@ -29,16 +29,16 @@
   background:
     linear-gradient(
       90deg,
-      rgba(9, 35, 40, 0.72) 0%,
-      rgba(9, 35, 40, 0.52) 32%,
-      rgba(9, 35, 40, 0.22) 65%,
-      rgba(9, 35, 40, 0.05) 100%
+      rgba(10, 10, 10, 0.72) 0%,
+      rgba(10, 10, 10, 0.52) 32%,
+      rgba(10, 10, 10, 0.22) 65%,
+      rgba(10, 10, 10, 0.05) 100%
     ),
     linear-gradient(
       0deg,
-      rgba(9, 35, 40, 0.48) 0%,
-      rgba(9, 35, 40, 0.14) 55%,
-      rgba(9, 35, 40, 0.02) 100%
+      rgba(10, 10, 10, 0.48) 0%,
+      rgba(10, 10, 10, 0.14) 55%,
+      rgba(10, 10, 10, 0.02) 100%
     );
 }
 
@@ -59,13 +59,13 @@
   color: #ffffff;
 
 font-size: clamp(58px, 7vw, 112px);
-  line-height: 0.91;
+  line-height: 1;
   font-weight: 400;
-  letter-spacing: -0.055em;
+  letter-spacing: -0.03em;
 }
 
 .hero h1 strong {
-  color: #8bbb92;
+  color: #b5b5b5;
   font-weight: 400;
 }
 
@@ -104,7 +104,7 @@ font-size: 15px;
   border: 1px solid rgba(255, 255, 255, 0.34);
   border-radius: 999px;
 
-  background: rgba(9, 35, 40, 0.25);
+  background: rgba(10, 10, 10, 0.25);
 
   color: #ffffff;
 
@@ -123,12 +123,12 @@ font-size: 13px;
 
 .scrollButton svg {
   flex-shrink: 0;
-  color: #8bbb92;
+  color: #b5b5b5;
 }
 
 .scrollButton:hover {
-  background: #12544f;
-  border-color: #12544f;
+  background: #1c1c1c;
+  border-color: #1c1c1c;
   transform: translateY(-2px);
 }
 

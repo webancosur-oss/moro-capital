@@ -3,7 +3,7 @@
 
   padding: 135px 0 150px;
 
-  background: #101414;
+  background: #121212;
   color: #ffffff;
 
   overflow: hidden;
@@ -38,14 +38,14 @@
   color: #ffffff;
 
 font-size: clamp(52px, 5.5vw, 76px);
-  line-height: 0.94;
+  line-height: 1.04;
   font-weight: 400;
 
-  letter-spacing: -0.055em;
+  letter-spacing: -0.03em;
 }
 
 .heading h2 strong {
-  color: #8bbb92;
+  color: #b5b5b5;
 
   font-weight: 400;
 }
@@ -117,7 +117,7 @@ transition:
 }
 
 .question:hover > span:first-child {
-  color: #8bbb92;
+  color: #b5b5b5;
 }
 
 .open .question {
@@ -125,7 +125,7 @@ transition:
 }
 
 .open .question > span:first-child {
-  color: #8bbb92;
+  color: #b5b5b5;
 }
 
 /* =========================================================
@@ -155,15 +155,15 @@ transition:
 }
 
 .question:hover .icon {
-  border-color: #8bbb92;
+  border-color: #b5b5b5;
 
-  color: #8bbb92;
+  color: #b5b5b5;
 }
 
 .open .icon {
-  background: #2a835f;
+  background: #2e2e2e;
 
-  border-color: #2a835f;
+  border-color: #2e2e2e;
 
   color: #ffffff;
 }
@@ -245,7 +245,7 @@ font-size: 12px;
 
   gap: 12px;
 
-  color: #8bbb92;
+  color: #b5b5b5;
 
   text-decoration: none;
 

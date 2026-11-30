@@ -1,8 +1,8 @@
 .simulator {
-  --dark: #092328;
-  --dark-2: #12544f;
-  --green: #2a835f;
-  --soft-green: #8bbb92;
+  --dark: #0a0a0a;
+  --dark-2: #1c1c1c;
+  --green: #00a74f;
+  --soft-green: #b5b5b5;
 
   position: relative;
   overflow: hidden;
@@ -18,7 +18,7 @@
   top: -300px;
   right: -250px;
   border-radius: 50%;
-  background: rgba(42, 131, 95, 0.08);
+  background: rgba(46, 46, 46, 0.08);
   filter: blur(80px);
   pointer-events: none;
 }
@@ -44,10 +44,11 @@
 
 .header h2 {
   margin: 0;
+  color: #ffffff;
 font-size: clamp(3.5rem, 6vw, 6.5rem);
   font-weight: 400;
-  line-height: 0.92;
-  letter-spacing: -0.065em;
+  line-height: 1;
+  letter-spacing: -0.035em;
 }
 
 .headerDescription {
@@ -105,8 +106,8 @@ font-size: clamp(3.5rem, 6vw, 6.5rem);
 .amountHeader strong {
 font-size: clamp(2.6rem, 4vw, 4.3rem);
   font-weight: 400;
-  line-height: 0.9;
-  letter-spacing: -0.055em;
+  line-height: 1;
+  letter-spacing: -0.03em;
 }
 
 /* =========================
@@ -168,7 +169,7 @@ font-size: clamp(2.6rem, 4vw, 4.3rem);
   margin-top: 30px;
   padding: 20px;
   border-radius: 20px;
-  background: rgba(42, 131, 95, 0.12);
+  background: rgba(46, 46, 46, 0.12);
 }
 
 .summaryIcon {
@@ -263,7 +264,7 @@ font-size: clamp(2.6rem, 4vw, 4.3rem);
   color: var(--soft-green);
 font-size: 32px;
   font-weight: 400;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.02em;
 }
 
 /* =========================
@@ -297,8 +298,8 @@ font-size: 32px;
   margin: 13px 0 0;
 font-size: clamp(2.7rem, 4vw, 4.5rem);
   font-weight: 400;
-  line-height: 0.9;
-  letter-spacing: -0.055em;
+  line-height: 1;
+  letter-spacing: -0.03em;
 }
 
 .plansHeader > svg {
@@ -319,9 +320,9 @@ font-size: clamp(2.7rem, 4vw, 4.5rem);
   position: relative;
   min-height: 390px;
   padding: 22px;
-  border: 1px solid rgba(9, 35, 40, 0.12);
+  border: 1px solid rgba(10, 10, 10, 0.12);
   border-radius: 22px;
-  background: #f5f6f2;
+  background: #f4f4f4;
   color: var(--dark);
   text-align: left;
   cursor: pointer;
@@ -366,7 +367,7 @@ font-size: clamp(2.7rem, 4vw, 4.5rem);
   align-items: center;
   justify-content: center;
   border-radius: 50%;
-  background: rgba(42, 131, 95, 0.13);
+  background: rgba(46, 46, 46, 0.13);
   color: var(--green);
 }
 
@@ -379,8 +380,8 @@ font-size: clamp(2.7rem, 4vw, 4.5rem);
   margin-top: 55px;
 font-size: clamp(4rem, 6vw, 6rem);
   font-weight: 400;
-  line-height: 0.8;
-  letter-spacing: -0.08em;
+  line-height: 1;
+  letter-spacing: -0.04em;
   color: var(--green);
 }
 
@@ -394,7 +395,7 @@ font-size: clamp(4rem, 6vw, 6rem);
   justify-content: space-between;
   gap: 12px;
   padding: 15px 0;
-  border-bottom: 1px solid rgba(9, 35, 40, 0.1);
+  border-bottom: 1px solid rgba(10, 10, 10, 0.1);
 }
 
 .planActive .planDetails {
@@ -402,7 +403,7 @@ font-size: clamp(4rem, 6vw, 6rem);
 }
 
 .planDetails span {
-  color: rgba(9, 35, 40, 0.52);
+  color: rgba(10, 10, 10, 0.52);
   font-size: 11px;
 }
 
@@ -427,7 +428,7 @@ font-size: clamp(4rem, 6vw, 6rem);
   position: absolute;
   right: 22px;
   bottom: 19px;
-  color: rgba(9, 35, 40, 0.4);
+  color: rgba(10, 10, 10, 0.4);
   font-size: 10px;
 }
 
@@ -447,11 +448,11 @@ font-size: clamp(4rem, 6vw, 6rem);
   margin-top: 20px;
   padding: 15px 18px;
   border-radius: 999px;
-  background: #edf2ed;
+  background: #f0f0f0;
 }
 
 .annualReference span {
-  color: rgba(9, 35, 40, 0.55);
+  color: rgba(10, 10, 10, 0.55);
   font-size: 11px;
 }
 
@@ -490,8 +491,8 @@ font-size: clamp(4rem, 6vw, 6rem);
   margin: 10px 0 0;
 font-size: clamp(2.5rem, 4vw, 4rem);
   font-weight: 400;
-  line-height: 0.92;
-  letter-spacing: -0.055em;
+  line-height: 1;
+  letter-spacing: -0.03em;
 }
 
 .comparisonHeader p {
@@ -579,7 +580,7 @@ font-size: clamp(2.5rem, 4vw, 4rem);
   align-items: center;
   justify-content: center;
   border-radius: 50%;
-  background: rgba(139, 187, 146, 0.1);
+  background: rgba(181, 181, 181, 0.1);
   color: var(--soft-green);
 }
 

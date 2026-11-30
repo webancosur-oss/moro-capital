@@ -3,7 +3,7 @@
 
   overflow: hidden;
 
-  background: #092328;
+  background: #0a0a0a;
 
   padding: 145px 0 150px;
 }
@@ -46,9 +46,9 @@ font-size:
 
   font-weight: 400;
 
-  letter-spacing: -0.065em;
+  letter-spacing: -0.035em;
 
-  line-height: 0.91;
+  line-height: 1;
 }
 
 .title strong {
@@ -66,7 +66,7 @@ font-size:
 
   margin-top: 30px;
 
-  background: #8bbb92;
+  background: #b5b5b5;
 }
 
 
@@ -166,9 +166,9 @@ font-size: 15px;
   background:
     linear-gradient(
       180deg,
-      rgba(9, 35, 40, 0.04) 15%,
-      rgba(9, 35, 40, 0.18) 55%,
-      rgba(9, 35, 40, 0.82) 100%
+      rgba(10, 10, 10, 0.04) 15%,
+      rgba(10, 10, 10, 0.18) 55%,
+      rgba(10, 10, 10, 0.82) 100%
     );
 }
 
@@ -213,9 +213,9 @@ font-size:
 
   font-weight: 400;
 
-  letter-spacing: -0.05em;
+  letter-spacing: -0.03em;
 
-  line-height: 0.98;
+  line-height: 1.04;
 }
 
 
@@ -232,7 +232,7 @@ font-size:
 
   padding: 45px 40px;
 
-  background: #2a835f;
+  background: #2e2e2e;
 
   color: #ffffff;
 }
@@ -245,7 +245,7 @@ font-size:
 
   font-weight: 400;
 
-  letter-spacing: -0.05em;
+  letter-spacing: -0.03em;
 
   line-height: 1;
 }
@@ -303,14 +303,14 @@ font-size: 12px;
 
   padding: 30px;
 
-  background: #092328;
+  background: #0a0a0a;
 
   transition:
     background 0.4s ease;
 }
 
 .insight:hover {
-  background: #12544f;
+  background: #1c1c1c;
 }
 
 
@@ -337,11 +337,11 @@ font-size: 12px;
   width: 43px;
   height: 43px;
 
-  color: #8bbb92;
+  color: #b5b5b5;
 
   border:
     1px solid
-    rgba(139, 187, 146, 0.35);
+    rgba(181, 181, 181, 0.35);
 
   border-radius: 50%;
 }
@@ -369,7 +369,7 @@ font-size: 42px;
 
   font-weight: 400;
 
-  letter-spacing: -0.045em;
+  letter-spacing: -0.025em;
 
   line-height: 1;
 }
@@ -379,7 +379,7 @@ font-size: 42px;
 
   margin-bottom: 28px;
 
-  color: #8bbb92;
+  color: #b5b5b5;
 
 font-size: 9px;
 
@@ -453,9 +453,9 @@ font-size:
 
   font-weight: 400;
 
-  letter-spacing: -0.05em;
+  letter-spacing: -0.03em;
 
-  line-height: 0.98;
+  line-height: 1.04;
 }
 
 .ctaText strong {
@@ -503,11 +503,11 @@ font-size: 12px;
 }
 
 .button:hover {
-  color: #092328;
+  color: #0a0a0a;
 
-  background: #8bbb92;
+  background: #b5b5b5;
 
-  border-color: #8bbb92;
+  border-color: #b5b5b5;
 }
 
 .buttonIcon {
@@ -521,7 +521,7 @@ font-size: 12px;
 
   border-radius: 50%;
 
-  background: #2a835f;
+  background: #2e2e2e;
 
   color: #ffffff;
 
@@ -531,7 +531,7 @@ font-size: 12px;
 }
 
 .button:hover .buttonIcon {
-  color: #092328;
+  color: #0a0a0a;
 
   background: #ffffff;
 }
@@ -648,7 +648,7 @@ font-size: 12px;
     font-size:
       clamp(46px, 13vw, 64px);
 
-    line-height: 0.94;
+    line-height: 1.04;
   }
 
   .accent {

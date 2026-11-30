@@ -173,7 +173,7 @@ export default function QuienesSomosPage() {
               <h2>
                 Un grupo que
                 <br />
-                <em>transforma.</em>
+                <em>transforma</em>
               </h2>
             </div>
 
@@ -325,11 +325,11 @@ export default function QuienesSomosPage() {
 
             <div>
               <h2>
-                Todo puede cambiar.
+                Todo puede cambiar
               </h2>
 
               <h3>
-                Menos <em>nuestros valores.</em>
+                Menos <em>nuestros valores</em>
               </h3>
             </div>
 
@@ -382,57 +382,6 @@ export default function QuienesSomosPage() {
 
 
       {/* =====================================================
-          CULTURE
-      ===================================================== */}
-
-      <section className={styles.culture}>
-
-        <Container>
-
-          <Reveal className={styles.cultureGrid}>
-
-            <div className={styles.cultureVisual}>
-
-              <img
-                src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1800&q=90"
-                alt="Arquitectura y planificación"
-              />
-
-            </div>
-
-
-            <div className={styles.cultureText}>
-
-              <h2>
-                Servimos
-                <br />
-                y soñamos
-                <br />
-                <em>en grande.</em>
-              </h2>
-
-              <p>
-                Creemos que hacer empresa también significa tener una
-                forma de trabajar. Una forma de relacionarnos. Una forma
-                de asumir los desafíos.
-              </p>
-
-              <p>
-                Por eso nuestros valores no son solamente declaraciones:
-                son la manera en que buscamos construir nuestros proyectos,
-                nuestros equipos y nuestro futuro.
-              </p>
-
-            </div>
-
-          </Reveal>
-
-        </Container>
-
-      </section>
-
-
-      {/* =====================================================
           GROUP
       ===================================================== */}
 
@@ -440,52 +389,69 @@ export default function QuienesSomosPage() {
 
         <Container>
 
-          <Reveal className={styles.groupHeader}>
+          <div className={styles.groupLayout}>
 
-            <h2>
-              Diferentes líneas.
-              <br />
-              <em>Una misma visión.</em>
-            </h2>
+            <Reveal className={styles.groupHeader}>
 
-            <p>
-              Moro Capital reúne diferentes negocios y capacidades
-              alrededor de una misma visión de desarrollo.
-            </p>
+              <span className={styles.groupEyebrow}>
+                Nuestro grupo
+              </span>
 
-          </Reveal>
+              <h2>
+                Diferentes líneas
+                <br />
+                <em>una misma visión</em>
+              </h2>
+
+              <p>
+                Moro Capital reúne diferentes negocios y capacidades
+                alrededor de una misma visión de desarrollo.
+              </p>
+
+              <div className={styles.groupCount}>
+                <strong>
+                  {String(groupLines.length).padStart(2, "0")}
+                </strong>
+                <span>líneas de negocio</span>
+              </div>
+
+            </Reveal>
 
 
-          <div className={styles.groupGrid}>
+            <div className={styles.lineList}>
 
-            {groupLines.map((line) => {
-              const Icon = line.icon;
+              {groupLines.map((line, index) => {
+                const Icon = line.icon;
 
-              return (
-                <Reveal
-                  className={styles.groupCard}
-                  key={line.title}
-                >
+                return (
+                  <Reveal
+                    key={line.title}
+                    delay={index * 0.04}
+                  >
+                    <div className={styles.lineRow}>
 
-                  <div className={styles.groupCardTop}>
+                      <span className={styles.lineIndex}>
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
 
-                    <div className={styles.groupIcon}>
-                      <Icon
-                        size={19}
-                        strokeWidth={1.5}
-                      />
+                      <div className={styles.lineBody}>
+                        <h3>{line.title}</h3>
+                        <p>{line.text}</p>
+                      </div>
+
+                      <span className={styles.lineIcon}>
+                        <Icon
+                          size={20}
+                          strokeWidth={1.5}
+                        />
+                      </span>
+
                     </div>
+                  </Reveal>
+                );
+              })}
 
-                  </div>
-
-                  <div>
-                    <h3>{line.title}</h3>
-                    <p>{line.text}</p>
-                  </div>
-
-                </Reveal>
-              );
-            })}
+            </div>
 
           </div>
 
@@ -511,7 +477,7 @@ export default function QuienesSomosPage() {
             <h2>
               El futuro empieza
               <br />
-              con una <em>visión.</em>
+              con una <em>visión</em>
             </h2>
 
             <Link

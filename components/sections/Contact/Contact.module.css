@@ -1,16 +1,16 @@
 .page {
-  --dark: #092328;
-  --dark-deep: #101414;
-  --dark-soft: #12544f;
+  --dark: #0a0a0a;
+  --dark-deep: #121212;
+  --dark-soft: #1c1c1c;
 
-  --green: #2a835f;
-  --light-green: #8bbb92;
+  --green: #00a74f;
+  --light-green: #3dbb74;
 
   --cream: #f4f2ec;
   --white: #ffffff;
 
-  --text: #092328;
-  --body: #52615e;
+  --text: #0a0a0a;
+  --body: #5a5a5a;
 
   min-height: 100vh;
 
@@ -59,8 +59,8 @@
 
   background: radial-gradient(
     circle,
-    rgba(42, 131, 95, 0.3) 0%,
-    rgba(42, 131, 95, 0.08) 40%,
+    rgba(46, 46, 46, 0.3) 0%,
+    rgba(46, 46, 46, 0.08) 40%,
     transparent 70%
   );
 
@@ -81,15 +81,15 @@
 
 font-size: clamp(64px, 8vw, 118px);
 
-  line-height: 0.88;
+  line-height: 1;
 
   font-weight: 400;
 
-  letter-spacing: -0.06em;
+  letter-spacing: -0.035em;
 }
 
 .heroContent h1 strong {
-  color: #8bbb92;
+  color: #b5b5b5;
 
   font-weight: 400;
 }
@@ -115,7 +115,7 @@ font-size: 15px;
 
   background: #f4f2ec;
 
-  color: #092328;
+  color: #0a0a0a;
 }
 
 .contactGrid {
@@ -141,19 +141,19 @@ font-size: 15px;
 .infoIntro h2 {
   margin: 0;
 
-  color: #092328;
+  color: #0a0a0a;
 
 font-size: clamp(46px, 5vw, 70px);
 
-  line-height: 0.94;
+  line-height: 1.04;
 
   font-weight: 400;
 
-  letter-spacing: -0.055em;
+  letter-spacing: -0.03em;
 }
 
 .infoIntro h2 strong {
-  color: #2a835f;
+  color: #2e2e2e;
 
   font-weight: 400;
 }
@@ -163,7 +163,7 @@ font-size: clamp(46px, 5vw, 70px);
 
   margin: 30px 0 0;
 
-  color: #52615e;
+  color: #5a5a5a;
 
 font-size: 14px;
 
@@ -173,7 +173,7 @@ font-size: 14px;
 .infoList {
   margin-top: 65px;
 
-  border-top: 1px solid rgba(9, 35, 40, 0.16);
+  border-top: 1px solid rgba(10, 10, 10, 0.16);
 }
 
 .infoItem {
@@ -187,9 +187,9 @@ font-size: 14px;
 
   gap: 18px;
 
-  border-bottom: 1px solid rgba(9, 35, 40, 0.16);
+  border-bottom: 1px solid rgba(10, 10, 10, 0.16);
 
-  color: #092328;
+  color: #0a0a0a;
 
   text-decoration: none;
 
@@ -201,7 +201,7 @@ font-size: 14px;
 .infoItem:hover {
   padding-left: 8px;
 
-  background: rgba(42, 131, 95, 0.04);
+  background: rgba(46, 46, 46, 0.04);
 }
 
 .infoIcon {
@@ -211,11 +211,11 @@ font-size: 14px;
   display: grid;
   place-items: center;
 
-  border: 1px solid rgba(42, 131, 95, 0.28);
+  border: 1px solid rgba(46, 46, 46, 0.28);
 
   border-radius: 50%;
 
-  color: #2a835f;
+  color: #2e2e2e;
 }
 
 .infoText {
@@ -237,7 +237,7 @@ font-size: 10px;
 }
 
 .infoText strong {
-  color: #092328;
+  color: #0a0a0a;
 
 font-size: 13px;
 
@@ -245,7 +245,7 @@ font-size: 13px;
 }
 
 .infoArrow {
-  color: #2a835f;
+  color: #2e2e2e;
 
   transition:
     transform 0.25s ease,
@@ -255,7 +255,7 @@ font-size: 13px;
 .infoItem:hover .infoArrow {
   transform: translate(3px, -3px);
 
-  color: #092328;
+  color: #0a0a0a;
 }
 
 .infoNote {
@@ -278,7 +278,7 @@ font-size: 13px;
 
   border-radius: 50%;
 
-  background: #2a835f;
+  background: #2e2e2e;
 }
 
 .infoNote p {
@@ -304,10 +304,10 @@ font-size: 11px;
 
   background: #ffffff;
 
-  border: 1px solid rgba(9, 35, 40, 0.08);
+  border: 1px solid rgba(10, 10, 10, 0.08);
 
   box-shadow:
-    0 25px 70px rgba(9, 35, 40, 0.07);
+    0 25px 70px rgba(10, 10, 10, 0.07);
 }
 
 .form {
@@ -321,15 +321,15 @@ font-size: 11px;
 .formHeader h2 {
   margin: 0;
 
-  color: #092328;
+  color: #0a0a0a;
 
 font-size: clamp(38px, 4vw, 54px);
 
-  line-height: 0.96;
+  line-height: 1.04;
 
   font-weight: 400;
 
-  letter-spacing: -0.045em;
+  letter-spacing: -0.025em;
 }
 
 .formHeader p {
@@ -369,7 +369,7 @@ font-size: 13px;
 }
 
 .field > span {
-  color: #52615e;
+  color: #5a5a5a;
 
 font-size: 10px;
 
@@ -389,7 +389,7 @@ font-size: 10px;
 
   border: 0;
 
-  border-bottom: 1px solid rgba(9, 35, 40, 0.22);
+  border-bottom: 1px solid rgba(10, 10, 10, 0.22);
 
   border-radius: 0;
 
@@ -397,7 +397,7 @@ font-size: 10px;
 
   background: transparent;
 
-  color: #092328;
+  color: #0a0a0a;
 
 font-size: 14px;
 
@@ -432,8 +432,8 @@ font-size: 14px;
   appearance: none;
 
   background-image:
-    linear-gradient(45deg, transparent 50%, #52615e 50%),
-    linear-gradient(135deg, #52615e 50%, transparent 50%);
+    linear-gradient(45deg, transparent 50%, #5a5a5a 50%),
+    linear-gradient(135deg, #5a5a5a 50%, transparent 50%);
 
   background-position:
     calc(100% - 8px) 20px,
@@ -449,7 +449,7 @@ font-size: 14px;
 .field input:focus,
 .field select:focus,
 .field textarea:focus {
-  border-color: #2a835f;
+  border-color: #2e2e2e;
 }
 
 /* =========================================================
@@ -488,7 +488,7 @@ font-size: 14px;
 
   margin-top: 1px;
 
-  accent-color: #2a835f;
+  accent-color: #2e2e2e;
 
   cursor: pointer;
 }
@@ -520,7 +520,7 @@ font-size: 10px;
 
   border-radius: 999px;
 
-  background: #092328;
+  background: #0a0a0a;
 
   color: #ffffff;
 
@@ -536,7 +536,7 @@ font-size: 12px;
 }
 
 .submit:hover {
-  background: #2a835f;
+  background: #2e2e2e;
 
   transform: translateY(-2px);
 }
@@ -550,9 +550,9 @@ font-size: 12px;
 
   border-radius: 50%;
 
-  background: #8bbb92;
+  background: #b5b5b5;
 
-  color: #092328;
+  color: #0a0a0a;
 }
 
 /* =========================================================
@@ -582,9 +582,9 @@ font-size: 12px;
 
   border-radius: 50%;
 
-  background: #8bbb92;
+  background: #b5b5b5;
 
-  color: #092328;
+  color: #0a0a0a;
 }
 
 .successIcon span {
@@ -595,19 +595,19 @@ font-size: 20px;
 .success h2 {
   margin: 0;
 
-  color: #092328;
+  color: #0a0a0a;
 
 font-size: clamp(45px, 5vw, 68px);
 
-  line-height: 0.94;
+  line-height: 1.04;
 
   font-weight: 400;
 
-  letter-spacing: -0.05em;
+  letter-spacing: -0.03em;
 }
 
 .success h2 strong {
-  color: #2a835f;
+  color: #2e2e2e;
 
   font-weight: 400;
 }
@@ -617,7 +617,7 @@ font-size: clamp(45px, 5vw, 68px);
 
   margin: 28px 0 35px;
 
-  color: #52615e;
+  color: #5a5a5a;
 
 font-size: 13px;
 
@@ -627,13 +627,13 @@ font-size: 13px;
 .reset {
   padding: 13px 22px;
 
-  border: 1px solid rgba(9, 35, 40, 0.2);
+  border: 1px solid rgba(10, 10, 10, 0.2);
 
   border-radius: 999px;
 
   background: transparent;
 
-  color: #092328;
+  color: #0a0a0a;
 
 font-size: 11px;
 
@@ -645,7 +645,7 @@ font-size: 11px;
 }
 
 .reset:hover {
-  background: #092328;
+  background: #0a0a0a;
 
   color: #ffffff;
 }
@@ -661,7 +661,7 @@ font-size: 11px;
 
   align-items: center;
 
-  background: #092328;
+  background: #0a0a0a;
 
   color: #ffffff;
 }
@@ -685,15 +685,15 @@ font-size: 11px;
 
 font-size: clamp(52px, 6.5vw, 96px);
 
-  line-height: 0.92;
+  line-height: 1;
 
   font-weight: 400;
 
-  letter-spacing: -0.055em;
+  letter-spacing: -0.03em;
 }
 
 .closing h2 strong {
-  color: #8bbb92;
+  color: #b5b5b5;
 
   font-weight: 400;
 }
@@ -732,13 +732,13 @@ font-size: 12px;
 }
 
 .closingButton svg {
-  color: #8bbb92;
+  color: #b5b5b5;
 }
 
 .closingButton:hover {
-  background: #12544f;
+  background: #1c1c1c;
 
-  border-color: #12544f;
+  border-color: #1c1c1c;
 
   transform: translateY(-2px);
 }

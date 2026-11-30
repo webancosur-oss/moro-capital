@@ -1,10 +1,10 @@
 .page {
-  --dark: #092328;
-  --dark-soft: #12544f;
-  --green: #2a835f;
-  --light-green: #8bbb92;
+  --dark: #0a0a0a;
+  --dark-soft: #1c1c1c;
+  --green: #00a74f;
+  --light-green: #3dbb74;
   --cream: #f4f2ec;
-  --text: #092328;
+  --text: #0a0a0a;
 
   background: var(--cream);
   color: var(--text);
@@ -31,9 +31,9 @@
 .projectsHeader h2 {
   margin: 0;
 font-size: clamp(54px, 6vw, 88px);
-  line-height: 0.92;
+  line-height: 1;
   font-weight: 400;
-  letter-spacing: -0.055em;
+  letter-spacing: -0.03em;
 }
 
 .projectsHeader h2 strong {
@@ -43,7 +43,7 @@ font-size: clamp(54px, 6vw, 88px);
 
 .projectsHeader p {
   margin: 0;
-  color: #52615e;
+  color: #5a5a5a;
 font-size: 14px;
   line-height: 1.75;
 }
@@ -87,10 +87,11 @@ font-size: 14px;
 .closing h2 {
   max-width: 950px;
   margin: 0;
+  color: #ffffff;
 font-size: clamp(55px, 7vw, 105px);
-  line-height: 0.92;
+  line-height: 1;
   font-weight: 400;
-  letter-spacing: -0.055em;
+  letter-spacing: -0.03em;
 }
 
 .closing h2 strong {
