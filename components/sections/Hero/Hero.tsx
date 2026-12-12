@@ -23,32 +23,32 @@ const slides: HeroSlide[] = [
     title: "EXPERIENCIA",
     description:
       "Más de 10 años de experiencia desarrollando y ejecutando proyectos inmobiliarios.",
-    image: "/images/hero/hero-experiencia.jpg",
-    alt: "Desarrollo inmobiliario Moro Capital",
+    image: "/images/straton/obra-experiencia.webp",
+    alt: "Ingeniero supervisando un edificio en construcción",
   },
   {
     id: 2,
     title: "RESPALDO",
     description:
       "El respaldo de un grupo económico con experiencia inmobiliaria, proyectos en ejecución y propiedades en garantía.",
-    image: "/images/hero/hero-respaldo.jpg",
-    alt: "Respaldo del grupo Moro Capital",
+    image: "/images/straton/equipo-respaldo.webp",
+    alt: "Equipo de obra del grupo en un proyecto en ejecución",
   },
   {
     id: 3,
     title: "GESTIÓN",
     description:
       "Gestión financiera transparente y eficiente orientada a generar oportunidades de inversión en el sector inmobiliario.",
-    image: "/images/hero/hero-gestion.jpg",
-    alt: "Gestión financiera y desarrollo inmobiliario",
+    image: "/images/straton/ingeniera-gestion.webp",
+    alt: "Ingeniera revisando el avance de obra",
   },
   {
     id: 4,
     title: "OPORTUNIDAD",
     description:
       "Participa en el desarrollo de proyectos inmobiliarios a través de una alternativa de inversión de renta fija.",
-    image: "/images/hero/hero-oportunidad.jpg",
-    alt: "Oportunidad de inversión inmobiliaria",
+    image: "/images/straton/vision-ciudad.webp",
+    alt: "Equipo observando la ciudad desde un proyecto en altura",
   },
 ];
 

@@ -141,8 +141,8 @@ export default function QuienesSomosPage() {
             <Reveal className={styles.heroVisual}>
 
               <img
-                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=90"
-                alt="Arquitectura contemporánea"
+                src="/images/straton/equipo-grupo.webp"
+                alt="Equipo del grupo reunido en obra"
               />
 
               <div className={styles.heroVisualText}>
@@ -250,8 +250,8 @@ export default function QuienesSomosPage() {
         <div className={styles.purposeImage}>
 
           <img
-            src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1800&q=90"
-            alt="Construcción y desarrollo inmobiliario"
+            src="/images/straton/equipo-edificio.webp"
+            alt="Equipo frente a un edificio en construcción"
           />
 
         </div>
