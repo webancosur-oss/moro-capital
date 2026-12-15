@@ -141,8 +141,8 @@ export default function QuienesSomosPage() {
             <Reveal className={styles.heroVisual}>
 
               <img
-                src="/images/straton/equipo-grupo.webp"
-                alt="Equipo del grupo reunido en obra"
+                src="/images/straton/equipo-plano-cenital.webp"
+                alt="Equipo del grupo revisando un plano en obra"
               />
 
               <div className={styles.heroVisualText}>
