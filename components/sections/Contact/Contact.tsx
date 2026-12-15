@@ -123,7 +123,7 @@ Enviado desde la página web de Moro Capital.
               <h1>
                 Hablemos de
                 <br />
-                <strong>inversión.</strong>
+                <strong>inversión</strong>
               </h1>
 
               <p>

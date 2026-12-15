@@ -56,7 +56,7 @@
 
   color: var(--dark);
 
-font-size: clamp(72px, 8vw, 125px);
+font-size: clamp(52px, 5.5vw, 84px);
   font-weight: 400;
 
   line-height: 1;
@@ -1020,7 +1020,7 @@ font-size: 11px;
   }
 
   .heroText h1 {
-    font-size: 56px;
+    font-size: 44px;
   }
 
   .heroText > p {
@@ -1162,7 +1162,7 @@ font-size: 11px;
 
 @media (max-width: 400px) {
   .heroText h1 {
-    font-size: 47px;
+    font-size: 38px;
   }
 
   .heroVisual {

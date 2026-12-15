@@ -79,7 +79,7 @@
 
   color: #ffffff;
 
-font-size: clamp(64px, 8vw, 118px);
+font-size: clamp(46px, 5.5vw, 80px);
 
   line-height: 1;
 
@@ -860,7 +860,7 @@ font-size: 12px;
   }
 
   .heroContent h1 {
-    font-size: clamp(52px, 15vw, 76px);
+    font-size: clamp(40px, 11vw, 56px);
   }
 
   .heroContent p {
@@ -984,7 +984,7 @@ font-size: 12px;
   }
 
   .heroContent h1 {
-    font-size: 49px;
+    font-size: 38px;
   }
 
   .infoIntro h2 {

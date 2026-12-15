@@ -23,7 +23,7 @@ export default function FondosPage() {
                 <br />
                 vivienda que oferta
                 <br />
-                disponible.
+                disponible
               </h1>
             </div>
 

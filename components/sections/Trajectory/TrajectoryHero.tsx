@@ -19,7 +19,7 @@ export default function TrajectoryHero() {
             <br />
             trabajando
             <br />
-            <strong>el capital.</strong>
+            <strong>el capital</strong>
           </h1>
         </Reveal>
 

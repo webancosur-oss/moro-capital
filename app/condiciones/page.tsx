@@ -61,7 +61,7 @@ export default function CondicionesPage() {
               <h1>
                 Antes de invertir,
                 <br />
-                <span>conoce las reglas.</span>
+                <span>conoce las reglas</span>
               </h1>
             </div>
 
