@@ -198,6 +198,35 @@ html {
   scroll-behavior: smooth;
 
   -webkit-text-size-adjust: 100%;
+
+  zoom: var(--ui-zoom);
+}
+
+
+/* =========================================================
+   ESCALADO EN PANTALLAS DE ESCRITORIO MEDIANAS
+   ---------------------------------------------------------
+   El diseño está medido en px para monitores grandes; en
+   laptops (1366–1600 px o Windows al 125%) todo se veía
+   demasiado grande. Se reduce la escala de todo el sitio.
+   Las alturas en vh/svh se dividen entre --ui-zoom para que
+   sigan ocupando la pantalla completa.
+========================================================= */
+
+:root {
+  --ui-zoom: 1;
+}
+
+@media (min-width: 1025px) and (max-width: 1700px) {
+  :root {
+    --ui-zoom: 0.85;
+  }
+}
+
+@media (min-width: 1025px) and (max-width: 1440px) {
+  :root {
+    --ui-zoom: 0.8;
+  }
 }
 
 html,
@@ -207,7 +236,7 @@ body {
 }
 
 body {
-  min-height: 100vh;
+  min-height: calc(100vh / var(--ui-zoom));
 
   background: var(--color-background);
 
