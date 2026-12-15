@@ -75,7 +75,15 @@ font-size: 14px;
   min-height: 530px;
   display: flex;
   align-items: center;
-  background: var(--dark);
+  background:
+    linear-gradient(
+      90deg,
+      rgba(10, 10, 10, 0.92) 0%,
+      rgba(10, 10, 10, 0.78) 50%,
+      rgba(10, 10, 10, 0.55) 100%
+    ),
+    url("/images/straton/ladrillo.webp") center / cover no-repeat,
+    var(--dark);
   color: #ffffff;
 }
 

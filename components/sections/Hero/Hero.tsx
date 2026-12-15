@@ -31,8 +31,8 @@ const slides: HeroSlide[] = [
     title: "RESPALDO",
     description:
       "El respaldo de un grupo económico con experiencia inmobiliaria, proyectos en ejecución y propiedades en garantía.",
-    image: "/images/straton/equipo-respaldo.webp",
-    alt: "Equipo de obra del grupo en un proyecto en ejecución",
+    image: "/images/straton/equipo-planos.webp",
+    alt: "Equipo del grupo revisando planos en obra",
   },
   {
     id: 3,

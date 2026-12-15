@@ -817,10 +817,13 @@ font-size: 8px;
 
   background:
     linear-gradient(
-      120deg,
-      rgba(10, 10, 10, 0.97),
-      rgba(28, 28, 28, 0.94)
-    );
+      90deg,
+      rgba(10, 10, 10, 0.9) 0%,
+      rgba(10, 10, 10, 0.72) 50%,
+      rgba(10, 10, 10, 0.45) 100%
+    ),
+    url("/images/straton/straton-ciudad.webp") center 35% / cover no-repeat,
+    #0a0a0a;
 }
 
 .finalContent {
