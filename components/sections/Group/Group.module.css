@@ -56,7 +56,7 @@
 
   color: #f5f5f1;
 
-  font-size: clamp(3.3rem, 5.4vw, 5.8rem);
+  font-size: var(--title-main);
 
   font-weight: var(--weight-medium);
 
@@ -64,7 +64,6 @@
 
   letter-spacing: -0.025em;
 
-  text-transform: uppercase;
 }
 
 .introductionMain h2 strong {
@@ -492,7 +491,7 @@
   }
 
   .introductionMain h2 {
-    font-size: clamp(3rem, 6vw, 4.7rem);
+    font-size: var(--title-main);
   }
 
   .companies {
@@ -609,7 +608,7 @@
   }
 
   .introductionMain h2 {
-    font-size: clamp(2.55rem, 13vw, 4rem);
+    font-size: var(--title-main);
 
     line-height: 1.04;
   }
@@ -711,7 +710,7 @@
   }
 
   .introductionMain h2 {
-    font-size: 2.45rem;
+    font-size: var(--title-main);
   }
 
   .company {

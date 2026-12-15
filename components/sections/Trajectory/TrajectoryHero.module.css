@@ -58,7 +58,7 @@
 
   color: #ffffff;
 
-font-size: clamp(46px, 5vw, 78px);
+font-size: var(--title-main);
   line-height: 1;
   font-weight: 400;
   letter-spacing: -0.03em;
@@ -150,7 +150,7 @@ font-size: 13px;
 
   .hero h1 {
     max-width: 650px;
-    font-size: clamp(42px, 8vw, 62px);
+    font-size: var(--title-main);
   }
 
   .heroBottom {
@@ -176,7 +176,7 @@ font-size: 13px;
   }
 
   .hero h1 {
-    font-size: clamp(38px, 11vw, 54px);
+    font-size: var(--title-main);
   }
 
   .heroBottom {

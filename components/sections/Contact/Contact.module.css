@@ -79,7 +79,7 @@
 
   color: #ffffff;
 
-font-size: clamp(46px, 5.5vw, 80px);
+font-size: var(--title-main);
 
   line-height: 1;
 
@@ -143,7 +143,7 @@ font-size: 15px;
 
   color: #0a0a0a;
 
-font-size: clamp(46px, 5vw, 70px);
+font-size: var(--title-main);
 
   line-height: 1.04;
 
@@ -323,7 +323,7 @@ font-size: 11px;
 
   color: #0a0a0a;
 
-font-size: clamp(38px, 4vw, 54px);
+font-size: var(--title-main);
 
   line-height: 1.04;
 
@@ -683,7 +683,7 @@ font-size: 11px;
 
   color: #ffffff;
 
-font-size: clamp(52px, 6.5vw, 96px);
+font-size: var(--title-main);
 
   line-height: 1;
 
@@ -860,7 +860,7 @@ font-size: 12px;
   }
 
   .heroContent h1 {
-    font-size: clamp(40px, 11vw, 56px);
+    font-size: var(--title-main);
   }
 
   .heroContent p {
@@ -880,7 +880,7 @@ font-size: 12px;
   }
 
   .infoIntro h2 {
-    font-size: 48px;
+    font-size: var(--title-main);
   }
 
   .infoList {
@@ -912,7 +912,7 @@ font-size: 12px;
   }
 
   .formHeader h2 {
-    font-size: 39px;
+    font-size: var(--title-main);
   }
 
   .fieldsGrid {
@@ -960,7 +960,7 @@ font-size: 12px;
   }
 
   .closing h2 {
-    font-size: 52px;
+    font-size: var(--title-main);
   }
 
   .closingButton {
@@ -984,11 +984,11 @@ font-size: 12px;
   }
 
   .heroContent h1 {
-    font-size: 38px;
+    font-size: var(--title-main);
   }
 
   .infoIntro h2 {
-    font-size: 43px;
+    font-size: var(--title-main);
   }
 
   .formCard {
@@ -996,10 +996,10 @@ font-size: 12px;
   }
 
   .formHeader h2 {
-    font-size: 35px;
+    font-size: var(--title-main);
   }
 
   .closing h2 {
-    font-size: 45px;
+    font-size: var(--title-main);
   }
 }

@@ -55,7 +55,7 @@ export default function Market() {
               <h2 className={styles.title}>
                 Un mercado con
                 <br />
-                <strong>oportunidades por desarrollar.</strong>
+                <strong>oportunidades por desarrollar</strong>
               </h2>
 
               <div className={styles.accent} />
@@ -108,7 +108,7 @@ export default function Market() {
                 <h3>
                   La vivienda continúa siendo
                   <br />
-                  una necesidad estructural.
+                  una necesidad estructural
                 </h3>
 
               </div>
@@ -210,7 +210,7 @@ export default function Market() {
               <h3>
                 Una oportunidad comienza
                 <br />
-                <strong>con una visión.</strong>
+                <strong>con una visión</strong>
               </h3>
 
             </div>

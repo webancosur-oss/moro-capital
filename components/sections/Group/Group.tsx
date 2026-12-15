@@ -127,7 +127,7 @@ export default function Group() {
                 <br />
                 empresas, cuatro
                 <br />
-                <strong>socios directores.</strong>
+                <strong>socios directores</strong>
               </h2>
 
             </div>

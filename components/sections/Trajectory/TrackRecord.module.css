@@ -28,7 +28,7 @@
 
   color: #ffffff;
 
-font-size: clamp(48px, 5vw, 78px);
+font-size: var(--title-main);
   line-height: 1.04;
   font-weight: 400;
   letter-spacing: -0.025em;
@@ -146,7 +146,7 @@ font-size: 12px;
   }
 
   .header h2 {
-    font-size: 46px;
+    font-size: var(--title-main);
   }
 
   .header > p {

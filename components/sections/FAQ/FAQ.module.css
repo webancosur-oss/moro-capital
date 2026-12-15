@@ -37,7 +37,7 @@
 
   color: #ffffff;
 
-font-size: clamp(52px, 5.5vw, 76px);
+font-size: var(--title-main);
   line-height: 1.04;
   font-weight: 400;
 
@@ -313,7 +313,7 @@ font-size: 12px;
   }
 
   .heading h2 {
-    font-size: 50px;
+    font-size: var(--title-main);
   }
 
   .header > p {
@@ -372,7 +372,7 @@ font-size: 12px;
   }
 
   .heading h2 {
-    font-size: 44px;
+    font-size: var(--title-main);
   }
 
   .question {

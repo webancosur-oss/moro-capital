@@ -145,7 +145,7 @@ export default function FeaturedProject() {
               <h3>
                 Un proyecto que
                 <br />
-                <strong>materializa una visión.</strong>
+                <strong>materializa una visión</strong>
               </h3>
 
               <p>
@@ -193,7 +193,7 @@ export default function FeaturedProject() {
               <h3>
                 Experiencia que se
                 <br />
-                convierte en <strong>ejecución.</strong>
+                convierte en <strong>ejecución</strong>
               </h3>
 
             </div>

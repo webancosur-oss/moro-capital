@@ -45,7 +45,7 @@
 .header h2 {
   margin: 0;
   color: #ffffff;
-font-size: clamp(3.5rem, 6vw, 6.5rem);
+font-size: var(--title-main);
   font-weight: 400;
   line-height: 1;
   letter-spacing: -0.035em;
@@ -296,7 +296,7 @@ font-size: 32px;
 
 .plansHeader h3 {
   margin: 13px 0 0;
-font-size: clamp(2.7rem, 4vw, 4.5rem);
+font-size: var(--title-main);
   font-weight: 400;
   line-height: 1;
   letter-spacing: -0.03em;
@@ -489,7 +489,7 @@ font-size: clamp(4rem, 6vw, 6rem);
 
 .comparisonHeader h3 {
   margin: 10px 0 0;
-font-size: clamp(2.5rem, 4vw, 4rem);
+font-size: var(--title-main);
   font-weight: 400;
   line-height: 1;
   letter-spacing: -0.03em;
@@ -653,7 +653,7 @@ font-size: clamp(2.5rem, 4vw, 4rem);
   }
 
   .header h2 {
-    font-size: clamp(3rem, 15vw, 4.5rem);
+    font-size: var(--title-main);
   }
 
   .controlPanel,
@@ -701,7 +701,7 @@ font-size: clamp(2.5rem, 4vw, 4rem);
   }
 
   .plansHeader h3 {
-    font-size: 3rem;
+    font-size: var(--title-main);
   }
 
   .planCard {

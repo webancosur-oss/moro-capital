@@ -41,8 +41,7 @@
 
   color: #ffffff;
 
-font-size:
-    clamp(58px, 6.8vw, 100px);
+font-size: var(--title-main);
 
   font-weight: 400;
 
@@ -208,8 +207,7 @@ font-size: 9px;
 
   color: #ffffff;
 
-font-size:
-    clamp(36px, 4vw, 58px);
+font-size: var(--title-main);
 
   font-weight: 400;
 
@@ -448,8 +446,7 @@ font-size: 13px;
 
   color: #ffffff;
 
-font-size:
-    clamp(35px, 4vw, 56px);
+font-size: var(--title-main);
 
   font-weight: 400;
 
@@ -645,8 +642,7 @@ font-size: 12px;
   }
 
   .title {
-    font-size:
-      clamp(46px, 13vw, 64px);
+    font-size: var(--title-main);
 
     line-height: 1.04;
   }
@@ -688,7 +684,7 @@ font-size: 12px;
   }
 
   .visualContent h3 {
-    font-size: 32px;
+    font-size: var(--title-main);
   }
 
   .visualData {
@@ -738,7 +734,7 @@ font-size: 12px;
   }
 
   .ctaText h3 {
-    font-size: 34px;
+    font-size: var(--title-main);
   }
 
   .button {
@@ -760,7 +756,7 @@ font-size: 12px;
   }
 
   .title {
-    font-size: 43px;
+    font-size: var(--title-main);
   }
 
   .visualImage {
@@ -768,7 +764,7 @@ font-size: 12px;
   }
 
   .visualContent h3 {
-    font-size: 29px;
+    font-size: var(--title-main);
   }
 
   .dataNumber {

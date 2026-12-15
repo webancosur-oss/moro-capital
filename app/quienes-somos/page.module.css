@@ -56,7 +56,7 @@
 
   color: var(--dark);
 
-font-size: clamp(52px, 5.5vw, 84px);
+font-size: var(--title-main);
   font-weight: 400;
 
   line-height: 1;
@@ -180,7 +180,7 @@ font-size: 9px;
 
   color: #ffffff;
 
-font-size: clamp(58px, 6vw, 88px);
+font-size: var(--title-main);
   font-weight: 400;
 
   line-height: 1;
@@ -374,7 +374,7 @@ font-size: 12px;
 
   color: var(--dark);
 
-font-size: clamp(45px, 4.8vw, 68px);
+font-size: var(--title-main);
   font-weight: 400;
 
   line-height: 1;
@@ -469,13 +469,13 @@ font-weight: 400;
 .valuesHeader h2 {
   color: var(--dark);
 
-  font-size: clamp(53px, 5.8vw, 82px);
+  font-size: var(--title-main);
 }
 
 .valuesHeader h3 {
   color: var(--dark);
 
-  font-size: clamp(53px, 5.8vw, 82px);
+  font-size: var(--title-main);
 }
 
 .valuesHeader h3 em {
@@ -640,7 +640,7 @@ font-size: 8px;
 
   color: var(--dark);
 
-  font-size: clamp(48px, 5vw, 76px);
+  font-size: var(--title-main);
 
   font-weight: 400;
 
@@ -847,7 +847,7 @@ font-size: 10px;
 
   color: #ffffff;
 
-font-size: clamp(65px, 7vw, 105px);
+font-size: var(--title-main);
 
   font-weight: 400;
 
@@ -1023,7 +1023,7 @@ font-size: 11px;
   }
 
   .heroText h1 {
-    font-size: 44px;
+    font-size: var(--title-main);
   }
 
   .heroText > p {
@@ -1048,7 +1048,7 @@ font-size: 11px;
   .valuesHeader h2,
   .valuesHeader h3,
   .groupHeader h2 {
-    font-size: 48px;
+    font-size: var(--title-main);
   }
 
   .whoCopy .whoLead {
@@ -1089,7 +1089,7 @@ font-size: 11px;
   }
 
   .purposeBlock h2 {
-    font-size: 48px;
+    font-size: var(--title-main);
   }
 
   .purposeMain {
@@ -1155,7 +1155,7 @@ font-size: 11px;
   }
 
   .finalContent h2 {
-    font-size: 55px;
+    font-size: var(--title-main);
   }
 }
 
@@ -1165,7 +1165,7 @@ font-size: 11px;
 
 @media (max-width: 400px) {
   .heroText h1 {
-    font-size: 38px;
+    font-size: var(--title-main);
   }
 
   .heroVisual {
@@ -1176,7 +1176,7 @@ font-size: 11px;
   .valuesHeader h2,
   .valuesHeader h3,
   .groupHeader h2 {
-    font-size: 41px;
+    font-size: var(--title-main);
   }
 
   .stats {
@@ -1197,11 +1197,11 @@ font-size: 11px;
   }
 
   .purposeBlock h2 {
-    font-size: 42px;
+    font-size: var(--title-main);
   }
 
   .finalContent h2 {
-    font-size: 47px;
+    font-size: var(--title-main);
   }
 }
 

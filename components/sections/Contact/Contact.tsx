@@ -157,7 +157,7 @@ Enviado desde la página web de Moro Capital.
                   <h2>
                     Conversemos
                     <br />
-                    <strong>directamente.</strong>
+                    <strong>directamente</strong>
                   </h2>
 
                   <p>
@@ -258,7 +258,7 @@ Enviado desde la página web de Moro Capital.
                       <h2>
                         Cuéntanos cómo
                         <br />
-                        podemos ayudarte.
+                        podemos ayudarte
                       </h2>
 
                       <p>
@@ -406,7 +406,7 @@ Enviado desde la página web de Moro Capital.
                     <h2>
                       Consulta
                       <br />
-                      <strong>enviada.</strong>
+                      <strong>enviada</strong>
                     </h2>
 
                     <p>
@@ -450,7 +450,7 @@ Enviado desde la página web de Moro Capital.
                 <br />
                 el inicio de una nueva
                 <br />
-                <strong>oportunidad.</strong>
+                <strong>oportunidad</strong>
               </h2>
 
               <a

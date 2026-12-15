@@ -25,7 +25,7 @@ export default function Trajectory() {
               <h2>
                 Proyectos que
                 <br />
-                <strong>dejan huella.</strong>
+                <strong>dejan huella</strong>
               </h2>
 
               <p>
@@ -51,9 +51,9 @@ export default function Trajectory() {
         <div className={styles.closingInner}>
           <Reveal>
             <h2>
-              El capital importa.
+              El capital importa
               <br />
-              <strong>Lo que construimos con él, más.</strong>
+              <strong>Lo que construimos con él, más</strong>
             </h2>
           </Reveal>
         </div>

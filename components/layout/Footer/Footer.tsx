@@ -77,7 +77,7 @@ export default function Footer() {
             <h2>
               Hagamos que las
               <br />
-              oportunidades sucedan.
+              oportunidades sucedan
             </h2>
           </div>
 

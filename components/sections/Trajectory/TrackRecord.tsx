@@ -28,7 +28,7 @@ export default function TrackRecord() {
               <h2>
                 Capital que se
                 <br />
-                convierte en <strong>desarrollo.</strong>
+                convierte en <strong>desarrollo</strong>
               </h2>
             </div>
 

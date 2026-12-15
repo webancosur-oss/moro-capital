@@ -97,7 +97,7 @@
 
   color: var(--white);
 
-font-size: clamp(3.2rem, 5vw, 5rem);
+font-size: var(--title-main);
 
   font-weight: 400;
 
@@ -268,7 +268,7 @@ font-size: 9px;
 
   color: var(--text);
 
-font-size: clamp(3.7rem, 5.5vw, 6.3rem);
+font-size: var(--title-main);
 
   font-weight: 400;
 
@@ -374,7 +374,7 @@ font-size: 13px;
 
   color: var(--white);
 
-font-size: clamp(2.4rem, 3.4vw, 3.8rem);
+font-size: var(--title-main);
 
   font-weight: 400;
 
@@ -459,7 +459,7 @@ font-size: 11px;
 
   color: var(--text);
 
-font-size: clamp(3.8rem, 5.8vw, 6.5rem);
+font-size: var(--title-main);
 
   font-weight: 400;
 
@@ -618,7 +618,7 @@ font-size: 11px;
 
   color: var(--text);
 
-font-size: clamp(3.8rem, 5.8vw, 6.8rem);
+font-size: var(--title-main);
 
   font-weight: 400;
 
@@ -755,7 +755,7 @@ font-size: 11px;
 
   color: var(--white);
 
-font-size: clamp(4rem, 6.8vw, 7.8rem);
+font-size: var(--title-main);
 
   font-weight: 400;
 
@@ -900,7 +900,7 @@ font-size: 10px;
   }
 
   .heroTitle h1 {
-    font-size: clamp(3rem, 8vw, 4.2rem);
+    font-size: var(--title-main);
   }
 
   .heroInfo {
@@ -1018,7 +1018,7 @@ font-size: 10px;
   }
 
   .heroTitle h1 {
-    font-size: clamp(2.5rem, 11vw, 3.4rem);
+    font-size: var(--title-main);
 
     line-height: 1;
   }
@@ -1049,7 +1049,7 @@ font-size: 10px;
   }
 
   .introductionGrid h2 {
-    font-size: clamp(3rem, 13vw, 4.2rem);
+    font-size: var(--title-main);
   }
 
   .introductionContent .introductionLead {
@@ -1078,7 +1078,7 @@ font-size: 10px;
   }
 
   .noticeMain h2 {
-    font-size: 2.2rem;
+    font-size: var(--title-main);
   }
 
   .noticeMain p,
@@ -1104,7 +1104,7 @@ font-size: 10px;
   }
 
   .conditionsHeader h2 {
-    font-size: clamp(3.15rem, 14vw, 4.4rem);
+    font-size: var(--title-main);
   }
 
   .conditionsHeader > p {
@@ -1161,7 +1161,7 @@ font-size: 10px;
   }
 
   .riskTitle h2 {
-    font-size: clamp(3.2rem, 14vw, 4.5rem);
+    font-size: var(--title-main);
   }
 
   .riskContent .riskLead {
@@ -1180,7 +1180,7 @@ font-size: 10px;
   }
 
   .finalTitle h2 {
-    font-size: clamp(3.5rem, 15vw, 5rem);
+    font-size: var(--title-main);
   }
 
   .finalContent > p {
@@ -1205,22 +1205,22 @@ font-size: 10px;
   }
 
   .heroTitle h1 {
-    font-size: 2.4rem;
+    font-size: var(--title-main);
   }
 
 
   .introductionGrid h2 {
-    font-size: 2.8rem;
+    font-size: var(--title-main);
   }
 
 
   .noticeMain h2 {
-    font-size: 1.95rem;
+    font-size: var(--title-main);
   }
 
 
   .conditionsHeader h2 {
-    font-size: 2.8rem;
+    font-size: var(--title-main);
   }
 
   .condition {
@@ -1249,12 +1249,12 @@ font-size: 10px;
 
 
   .riskTitle h2 {
-    font-size: 2.8rem;
+    font-size: var(--title-main);
   }
 
 
   .finalTitle h2 {
-    font-size: 3.1rem;
+    font-size: var(--title-main);
   }
 }
 

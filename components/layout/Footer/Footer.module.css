@@ -112,7 +112,7 @@ font-size: 12px;
 .contactIntro h2 {
   margin: 0;
 
-font-size: clamp(38px, 3.4vw, 58px);
+font-size: var(--title-main);
 
   font-weight: 400;
 
@@ -700,7 +700,7 @@ font-size: 15px;
   }
 
   .contactIntro h2 {
-    font-size: 38px;
+    font-size: var(--title-main);
 
     line-height: 1.02;
   }
@@ -833,7 +833,7 @@ font-size: 15px;
   }
 
   .contactIntro h2 {
-    font-size: 34px;
+    font-size: var(--title-main);
   }
 
   .contactCard {

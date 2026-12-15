@@ -62,7 +62,7 @@ export default function FAQ() {
               <h2>
                 Preguntas que
                 <br />
-                <strong>merecen respuesta.</strong>
+                <strong>merecen respuesta</strong>
               </h2>
             </div>
 

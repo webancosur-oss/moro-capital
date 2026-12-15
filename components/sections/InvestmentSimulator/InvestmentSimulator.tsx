@@ -230,7 +230,7 @@ export default function InvestmentSimulator({
                 <h3>
                   Selecciona
                   <br />
-                  tu plazo.
+                  tu plazo
                 </h3>
               </div>
 
@@ -323,7 +323,7 @@ export default function InvestmentSimulator({
                 <h3>
                   Compara el resultado
                   <br />
-                  al mismo plazo.
+                  al mismo plazo
                 </h3>
               </div>
 

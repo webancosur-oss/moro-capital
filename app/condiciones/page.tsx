@@ -116,7 +116,7 @@ export default function CondicionesPage() {
               <br />
               también es parte
               <br />
-              de tu inversión.
+              de tu inversión
             </h2>
 
             <div className={styles.introductionContent}>
@@ -168,7 +168,7 @@ export default function CondicionesPage() {
               <h2>
                 Moro Capital no está
                 <br />
-                supervisada por la SMV.
+                supervisada por la SMV
               </h2>
 
               <p>
@@ -217,7 +217,7 @@ export default function CondicionesPage() {
             <h2>
               Lo que debes
               <br />
-              tener claro.
+              tener claro
             </h2>
 
             <p>
@@ -282,7 +282,7 @@ export default function CondicionesPage() {
                 <br />
                 inmobiliaria
                 <br />
-                <em>tiene riesgo.</em>
+                <em>tiene riesgo</em>
               </h2>
             </div>
 
@@ -334,9 +334,9 @@ export default function CondicionesPage() {
 
             <div className={styles.finalTitle}>
               <h2>
-                Entender antes.
+                Entender antes
                 <br />
-                <em>Invertir después.</em>
+                <em>Invertir después</em>
               </h2>
             </div>
 

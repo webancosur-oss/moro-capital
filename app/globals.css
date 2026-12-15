@@ -4,6 +4,9 @@
    ========================================================= */
 
 :root {
+  /* Tamaño único para los títulos principales de todas las secciones */
+  --title-main: clamp(2.4rem, 4vw, 4rem);
+
   /* Espacio reservado bajo el header fijo (top + alto + aire) */
   --header-offset: 150px;
 

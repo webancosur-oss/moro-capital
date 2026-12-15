@@ -27,7 +27,7 @@ export default function ProjectTimeline() {
             <h2>
               Dónde está
               <br />
-              <strong>trabajando.</strong>
+              <strong>trabajando</strong>
             </h2>
 
             <p>

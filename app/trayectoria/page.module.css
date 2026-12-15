@@ -30,7 +30,7 @@
 
 .projectsHeader h2 {
   margin: 0;
-font-size: clamp(54px, 6vw, 88px);
+font-size: var(--title-main);
   line-height: 1;
   font-weight: 400;
   letter-spacing: -0.03em;
@@ -96,7 +96,7 @@ font-size: 14px;
   max-width: 950px;
   margin: 0;
   color: #ffffff;
-font-size: clamp(55px, 7vw, 105px);
+font-size: var(--title-main);
   line-height: 1;
   font-weight: 400;
   letter-spacing: -0.03em;
@@ -143,7 +143,7 @@ font-size: clamp(55px, 7vw, 105px);
   }
 
   .projectsHeader h2 {
-    font-size: 52px;
+    font-size: var(--title-main);
   }
 
   .grid {
@@ -166,6 +166,6 @@ font-size: clamp(55px, 7vw, 105px);
   }
 
   .closing h2 {
-    font-size: 52px;
+    font-size: var(--title-main);
   }
 }
